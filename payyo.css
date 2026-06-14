@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+.active-btn {
+    border-color: 1px solid #0874f2;
+    background-color: #1469c966;
+}
