@@ -195,5 +195,5 @@ document.getElementById('transactions-button').addEventListener('click', functio
 
 // Log Out button function
 document.getElementById("logout-btn").addEventListener('click', function () {
-    window.location.href = "/index.html";
+    window.location.href = "index.html";
 })
